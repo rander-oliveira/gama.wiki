@@ -18,5 +18,7 @@ Cada história exibida no Blog deverá respeitar o seguinte formato:
 `...`
 
 ## Observações importantes
-a cada linha contendo 3 histórias, deverá inserir o botão de CTA
+- uma nova linha (com 3 histórias) deverá ser inserida sempre acima das linhas já existentes
+- a cada linha contendo 3 histórias, deverá inserir o botão de CTA
+- com essa nossa estrutura, estamos limitados a postar as histórias sempre de 3 em 3 (por linha) tomar o cuidado para que a altura de ambas não sejam muito distintas (pra não quebrar nosso layout)
 
